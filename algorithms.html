@@ -1,0 +1,59 @@
+<!-- Enhancement Two Page -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Austin Wolfe Capstone Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <div class="nav">
+        <h2>Austin Wolfe Portfolio</h2>
+        <ul>
+          <li><a href="index.html">Self-Assessment</a></li>
+          <li><a href="about.html">About the Project</a></li>
+          <li><a href="review.html">Code Review</a></li>
+          <li><a href="design.html">Software Design</a></li>
+          <li><a href="algorithms.html">Algorithms</a></li>
+          <li><a href="databases.html">Databases</a></li>
+        </ul>
+      </div>
+    </header>
+    <main>
+        <h1>Enhancement Two - Algorithms and Data Structures</h1>
+        <div class="content-photos">
+            <img src="images/home_original.png" alt="Original Algorithm Screen">
+            <img src="images/home_screen.png" alt="Current Algorithm Screen">
+            <img src="images/calendar.png" alt="Current Algorithm Screen">
+        </div>
+        <div class="content-text">
+            <p>
+                This enhancement works on the same artifact that was developed in enhancement 
+                one, my final project for CS-360. This weight tracking application was developed 
+                a few terms ago and allows the user to enter their daily weight, track progress 
+                towards a goal weight, then receive an SMS notification when the goal weight has 
+                been reached. I first chose this artifact for all enhancements since it would 
+                give me the most polished product possible for my portfolio when I start looking 
+                for jobs next month. The project, however, had an opportunity to be made more 
+                efficient by indexing the userId and date fields. While this would be a useful 
+                improvement for the original application, adding the ability to sort by date range 
+                assumes more database requests will be sent to the back end. By including the index, 
+                it reduces look-up time for dates from O(n) to O(log n + k), where k is the number 
+                of matching records in the table.
+            </p><br>
+            <p>
+                This enhancement effectively demonstrates proper design decisions that utilize 
+                algorithmic principles appropriate to the task’s solution. At this point in time, 
+                I do not plan to make any changes to the outcome-coverage plan pending further feedback 
+                from the instructor. During the development of this enhancement, the primary hurdle I 
+                encountered was utilizing the MaterialDatePicker() class since it required extensive 
+                documentation research and conversion of time formats. The process, however, allowed me 
+                to better understand the Android development library and the tools that are available to 
+                me as a developer. 
+            </p>
+        </div>
+    </main>
+  </body>
+</html>

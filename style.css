@@ -1,0 +1,113 @@
+/*                    */
+/*   Site Stylesheet  */
+/*                    */
+
+/* General Styling */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #d2d2d3;
+}
+
+h1 {
+    text-align: center;
+    padding: 20px;
+    background: #243264;
+    color: white;
+}
+
+p {
+    font-size: large;
+    text-indent: 60px;
+}
+
+iframe {
+    display: block;
+    margin: 20px auto;
+    width: 60%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+}
+
+
+/* Navigation layout */
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #172554;
+    color: white;
+}
+
+.nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    gap: 40px;
+    font-size: large;
+    padding-left: 40px;
+}
+
+.nav li {
+    color: white;
+    display: flex;
+    border-right: 2px solid white;
+    padding-right: 40px;
+}
+
+.nav li:last-child {
+    border-right: none;
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+}
+
+.nav a:hover {
+    color: grey;
+}
+
+/* Page content layout */
+.content-photos {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.content-photos img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 500px;
+    border-radius: 18px;
+    margin: 20px;
+}
+
+.content-text {
+    padding: 0 200px 20px;
+}
+
+/* Media Queries */
+@media (max-width: 530px) {p {font-size: medium;}}
+
+@media (max-width: 1200px) {
+    .content-text {padding: 40px;} 
+    .content-photos {flex-wrap: wrap;}
+}
+
+@media (max-width: 1395px) {
+    .nav {display: flex; justify-content: center;}
+    .nav ul {padding: 20px;}
+    .nav li {border-right: none;}
+}
